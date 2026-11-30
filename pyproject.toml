@@ -1,10 +1,10 @@
 [project]
 name = "qbit-manage-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server for qbit_manage's Web API (read + write)"
 license = "MIT"
 requires-python = ">=3.11"
-dependencies = ["fastmcp>=2.0.0"]
+dependencies = ["fastmcp>=2.0.0", "httpx>=0.27.0"]
 
 [project.scripts]
 qbit-manage-mcp = "qbit_manage_mcp:main"
